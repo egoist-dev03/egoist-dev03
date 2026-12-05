@@ -2,7 +2,7 @@
 
 # 김도현 · Dohyun Kim
 
-**Backend Engineer** · Java·Spring, 클라우드 운영
+**Backend Engineer** · NestJS·PostgreSQL 백엔드, 배포·운영 · Java·Spring 진행 중
 
 단국대학교 컴퓨터공학과 (휴학, 공군 복무 중)
 
@@ -35,6 +35,11 @@
 
 - **TradingView Lite**: Java·Spring으로 만드는 주문·체결 백엔드 (처음부터 다시 만드는 중)
 - **CFS**: Spring Boot + S3 호환 저장소로 만드는 개인 클라우드 드라이브. 로컬·Oracle Cloud·Cloudflare R2 어디서나 돌게 만들고, 내 서버에 Docker → K3s 순서로 올릴 예정
+
+## ✍️ Writing
+
+- [서버리스에서 공지 알림(SSE)이 일부 사람에게만 간 이유](https://egoist-dev03.github.io/posts/serverless-sse.html)
+- [좋아요 600번이 동시에 와도 정확히 +40이 되게 한 방법](https://egoist-dev03.github.io/posts/concurrency-likes.html)
 
 ## Awards
 
