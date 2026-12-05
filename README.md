@@ -6,11 +6,9 @@
 
 단국대학교 컴퓨터공학과 (휴학, 공군 복무 중)
 
-<!-- 사이트가 생기면 링크를 채운다 -->
-<!--
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white)](https://egoist-dev03.github.io)
 [![Resume](https://img.shields.io/badge/Resume-0A66C2?style=flat-square&logo=readthedocs&logoColor=white)](https://egoist-dev03.github.io/resume.html)
--->
+[![Email](https://img.shields.io/badge/vmflstm0310@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vmflstm0310@gmail.com)
 
 </div>
 
@@ -41,9 +39,10 @@
 
 | 날짜 | 내용 |
 |---|---|
+| 2026.11 | NASA Space Apps Challenge 2026 삿포로 특별상 |
 | 2026.11 | K-AWARDS 2026 대학부 AI 서비스 혁신 장려상 수상후보 (리허설) |
 | 2026.10 | SNU x Croche AI 앱 해커톤 본선 진출 (리허설) |
-| — | 공군 제8회 해커톤 장려상 (4명, 머신러닝 담당) |
+| 2026.07 | 공군 제8회 해커톤 (AI 경진대회) 장려상 (4명, 머신러닝 담당) |
 
 ## Certificates
 
