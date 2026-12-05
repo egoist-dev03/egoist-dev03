@@ -1,0 +1,59 @@
+<div align="center">
+
+# 김도현 · Dohyun Kim
+
+**Backend Engineer** · Java·Spring, 클라우드 운영
+
+단국대학교 컴퓨터공학과 (휴학, 공군 복무 중)
+
+<!-- 사이트가 생기면 링크를 채운다 -->
+<!--
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white)](https://egoist-dev03.github.io)
+[![Resume](https://img.shields.io/badge/Resume-0A66C2?style=flat-square&logo=readthedocs&logoColor=white)](https://egoist-dev03.github.io/resume.html)
+-->
+
+</div>
+
+## Tech Stack
+
+| 분야 | 쓴 것 |
+|---|---|
+| Backend | ![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| Data | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white) |
+| Infra | ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![Apache CloudStack](https://img.shields.io/badge/CloudStack-2C6EBE?style=flat-square&logo=apache&logoColor=white) |
+| 그 밖 | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
+
+## Projects
+
+| 프로젝트 | 언제 · 누구랑 | 내가 한 것 |
+|---|---|---|
+| [**공연 날 안내서 AI**](https://github.com/egoist-dev03/concert-guide-ai)<br>KU 캠퍼스타운 AI 글로벌 해커톤 | 2026.11 · 2명 | 백엔드(NestJS·Prisma·PostgreSQL)와 배포. 공연 1,243개 수집, 서버 시험 86개, 첫 응답 21초 → 약 4초. 커밋 74개 중 45개 |
+| [**MOVIA**](https://github.com/OutSpire-DEV/movia-server)<br>Hack the Audience 2026 | 2026.11 ~ 12 · 2명 | 백엔드·영상 합성 워커(Python·OpenCV)·기획. 장면 빛 맞추기, 카메라 추적 오류 수정, 운영 서버 자동 점검(GitHub Actions) |
+| [**리허설**](https://github.com/egoist-dev03/rehearsal)<br>SNU x Croche AI 앱 해커톤 | 2026.10 · 1인 | 지난 회차를 기억하는 AI 면접 코치. 기획·서버(Node.js)·화면·발표. 본선 진출 (240팀 → 20팀) |
+| **사설 클라우드 구축**<br>단국대 DKU expert | 2025 여름 · 2개월 | 서버 8대에 Apache CloudStack 설치. 네트워크 브리지, NFS 저장소. VM 생성과 대시보드까지 동작 |
+
+### 지금 하는 것
+
+- **TradingView Lite**: Java·Spring으로 만드는 주문·체결 백엔드 (처음부터 다시 만드는 중)
+- **CFS**: Spring Boot + S3 호환 저장소로 만드는 개인 클라우드 드라이브. 로컬·Oracle Cloud·Cloudflare R2 어디서나 돌게 만들고, 내 서버에 Docker → K3s 순서로 올릴 예정
+
+## Awards
+
+| 날짜 | 내용 |
+|---|---|
+| 2026.11 | K-AWARDS 2026 대학부 AI 서비스 혁신 장려상 수상후보 (리허설) |
+| 2026.10 | SNU x Croche AI 앱 해커톤 본선 진출 (리허설) |
+| — | 공군 제8회 해커톤 장려상 (4명, 머신러닝 담당) |
+
+## Certificates
+
+정보처리기사 · 네트워크관리사 2급 · SQLD · ADsP
+
+## Education & Experience
+
+| 기간 | 내용 |
+|---|---|
+| 2022.03 ~ 2028.02 (예정) | 단국대학교 컴퓨터공학과, 학점 4.1 / 4.5 |
+| 2023.09 ~ 2024.12 | 학부연구생, 컴퓨터 비전 연구실 (김대원 교수) |
+| 2025 여름 (2개월) | DKU expert, 사설 클라우드 구축 |
+| 2025.09 ~ 2027.05 (예정) | 공군 복무 |
