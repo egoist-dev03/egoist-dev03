@@ -8,6 +8,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white)](https://egoist-dev03.github.io)
 [![Resume](https://img.shields.io/badge/Resume-0A66C2?style=flat-square&logo=readthedocs&logoColor=white)](https://egoist-dev03.github.io/resume.html)
+[![Notion](https://img.shields.io/badge/Notion_이력서-000000?style=flat-square&logo=notion&logoColor=white)](https://hitoribochi.notion.site/Backend-Engineer-415c188665c680b8b177eab484f6d09c)
 [![Email](https://img.shields.io/badge/vmflstm0310@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vmflstm0310@gmail.com)
 
 </div>
@@ -25,10 +26,10 @@
 
 | 프로젝트 | 언제 · 누구랑 | 내가 한 것 |
 |---|---|---|
-| [**공연 날 안내서 AI**](https://github.com/egoist-dev03/concert-guide-ai)<br>KU 캠퍼스타운 AI 글로벌 해커톤 | 2026.11 · 2명 | 백엔드(NestJS·Prisma·PostgreSQL)와 배포. 공연 1,243개 수집, 서버 시험 86개, 첫 응답 21초 → 약 4초. 커밋 74개 중 45개 |
-| [**MOVIA**](https://github.com/OutSpire-DEV/movia-server)<br>Hack the Audience 2026 | 2026.11 ~ 12 · 2명 | 백엔드·영상 합성 워커(Python·OpenCV)·기획. 장면 빛 맞추기, 카메라 추적 오류 수정, 운영 서버 자동 점검(GitHub Actions) |
-| [**리허설**](https://github.com/egoist-dev03/rehearsal)<br>SNU x Croche AI 앱 해커톤 | 2026.10 · 1인 | 지난 회차를 기억하는 AI 면접 코치. 기획·서버(Node.js)·화면·발표. 본선 진출 (240팀 → 20팀) |
-| **사설 클라우드 구축**<br>단국대 DKU expert | 2025 여름 · 2개월 | 서버 8대에 Apache CloudStack 설치. 네트워크 브리지, NFS 저장소. VM 생성과 대시보드까지 동작 |
+| [**공연 날 안내서 AI**](https://github.com/egoist-dev03/concert-guide-ai)<br>KU 캠퍼스타운 AI 글로벌 해커톤<br>[자세히 →](https://egoist-dev03.github.io/projects/concert-guide.html) | 2026.11 · 2명 | 백엔드(NestJS·Prisma·PostgreSQL)와 배포. 공연 1,243개 수집, 서버 시험 86개, 첫 응답 21초 → 약 4초. 커밋 74개 중 45개 |
+| [**MOVIA**](https://github.com/OutSpire-DEV/movia-server)<br>Hack the Audience 2026<br>[자세히 →](https://egoist-dev03.github.io/projects/movia.html) | 2026.11 ~ 12 · 2명 | 백엔드·영상 합성 워커(Python·OpenCV)·기획. 장면 빛 맞추기, 카메라 추적 오류 수정, 운영 서버 자동 점검(GitHub Actions) |
+| [**리허설**](https://github.com/egoist-dev03/rehearsal)<br>SNU x Croche AI 앱 해커톤<br>[자세히 →](https://egoist-dev03.github.io/projects/rehearsal.html) | 2026.10 · 1인 | 지난 회차를 기억하는 AI 면접 코치. 기획·서버(Node.js)·화면·발표. 본선 진출 (240팀 → 20팀) |
+| **사설 클라우드 구축**<br>단국대 DKU expert<br>[자세히 →](https://egoist-dev03.github.io/projects/private-cloud.html) | 2025 여름 · 2개월 | 서버 8대에 Apache CloudStack 설치. 네트워크 브리지, NFS 저장소. VM 생성과 대시보드까지 동작 |
 
 ### 지금 하는 것
 
