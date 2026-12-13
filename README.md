@@ -30,10 +30,11 @@
 | [**MOVIA**](https://github.com/OutSpire-DEV/movia-server)<br>Hack the Audience 2026<br>[자세히 →](https://egoist-dev03.github.io/projects/movia.html) | 2026.11 ~ 12 · 2명 | 백엔드·영상 합성 워커(Python·OpenCV)·기획. 장면 빛 맞추기, 카메라 추적 오류 수정, 운영 서버 자동 점검(GitHub Actions) |
 | [**리허설**](https://github.com/egoist-dev03/rehearsal)<br>SNU x Croche AI 앱 해커톤<br>[자세히 →](https://egoist-dev03.github.io/projects/rehearsal.html) | 2026.10 · 1인 | 지난 회차를 기억하는 AI 면접 코치. 기획·서버(Node.js)·화면·발표. 본선 진출 (240팀 → 20팀) |
 | **사설 클라우드 구축**<br>단국대 DKU expert<br>[자세히 →](https://egoist-dev03.github.io/projects/private-cloud.html) | 2025 여름 · 2개월 | 서버 8대에 Apache CloudStack 설치. 네트워크 브리지, NFS 저장소. VM 생성과 대시보드까지 동작 |
+| [**DelRev**](https://github.com/egoist-dev03/DelRev)<br>단국대 캡스톤디자인 (Unity 게임)<br>[자세히 →](https://egoist-dev03.github.io/projects/delrev.html) | 2025.04 ~ 07 · 4명 | 저장소를 만들고 운영(LFS, 브랜치·머지). 가정주택 방해자 5종을 NavMesh·상태 기계로 처음 구현, 세이브 10칸. 커밋 31개 |
 
 ### 지금 하는 것
 
-- **TradingView Lite**: Java·Spring으로 만드는 주문·체결 백엔드 (처음부터 다시 만드는 중)
+- [**TradingView Lite**](https://github.com/egoist-dev03/TradingView_lite): Java·Spring으로 만드는 주문·체결 백엔드 (처음부터 다시 만드는 중)
 - **CFS**: Spring Boot + S3 호환 저장소로 만드는 개인 클라우드 드라이브. 로컬·Oracle Cloud·Cloudflare R2 어디서나 돌게 만들고, 내 서버에 Docker → K3s 순서로 올릴 예정
 
 ## ✍️ Writing
