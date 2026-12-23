@@ -4,7 +4,7 @@
 
 **Backend Engineer** · NestJS·PostgreSQL 백엔드, 배포·운영 · Java·Spring 진행 중
 
-단국대학교 컴퓨터공학과 (휴학, 공군 복무 중)
+단국대학교 컴퓨터공학과
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=githubpages&logoColor=white)](https://egoist-dev03.github.io)
 [![Resume](https://img.shields.io/badge/Resume-0A66C2?style=flat-square&logo=readthedocs&logoColor=white)](https://egoist-dev03.github.io/resume.html)
