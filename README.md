@@ -11,6 +11,8 @@
 [![Notion](https://img.shields.io/badge/Notion_이력서-000000?style=flat-square&logo=notion&logoColor=white)](https://hitoribochi.notion.site/Backend-Engineer-415c188665c680b8b177eab484f6d09c)
 [![Email](https://img.shields.io/badge/vmflstm0310@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:vmflstm0310@gmail.com)
 
+<sub>이전 개인 계정: <a href="https://github.com/hitori839">hitori839</a> (2022~, 학교 과제·스터디·캡스톤 기록)</sub>
+
 </div>
 
 ## Tech Stack
