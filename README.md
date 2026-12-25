@@ -31,8 +31,9 @@
 | [**MOVIA**](https://github.com/OutSpire-DEV/movia-server)<br>Hack the Audience 2026<br>[자세히 →](https://egoist-dev03.github.io/projects/movia.html) | 2026.11 ~ 12 · 2명 | 백엔드·영상 합성 워커(Python·OpenCV)·기획. 장면 빛 맞추기, 카메라 추적 오류 수정, 운영 서버 자동 점검(GitHub Actions) |
 | [**리허설**](https://github.com/egoist-dev03/rehearsal)<br>SNU x Croche AI 앱 해커톤<br>[자세히 →](https://egoist-dev03.github.io/projects/rehearsal.html) | 2026.10 · 1인 | 지난 회차를 기억하는 AI 면접 코치. 기획·서버(Node.js)·화면·발표. 본선 진출 (240팀 → 20팀) |
 | [**내 동네 눈 품질 카르테**](https://github.com/egoist-dev03/snow-trend-detective)<br>NASA Space Apps 2026 삿포로 특별상<br>[자세히 →](https://egoist-dev03.github.io/projects/snow-quality.html) | 2026.11 · 1인 | 홋카이도 눈이 무거워지는지 35년치 NASA·JAXA·기상청 데이터로 판정. 주제·기능·데이터 선정과 결과 검토, 일본어 발표. 코드 대부분은 AI(Claude) 작성 |
-| **사설 클라우드 구축**<br>단국대 DKU expert<br>[자세히 →](https://egoist-dev03.github.io/projects/private-cloud.html) | 2025 여름 · 2개월 | 서버 8대에 Apache CloudStack 설치. 네트워크 브리지, NFS 저장소. VM 생성과 대시보드까지 동작 |
+| **사설 클라우드 구축**<br>단국대 DKU SWExpert<br>[자세히 →](https://egoist-dev03.github.io/projects/private-cloud.html) | 2025 여름 · 2개월 | 서버 8대에 Apache CloudStack 설치. 네트워크 브리지, NFS 저장소. VM 생성과 대시보드까지 동작 |
 | [**DelRev**](https://github.com/egoist-dev03/DelRev)<br>단국대 캡스톤디자인 (Unity 게임)<br>[자세히 →](https://egoist-dev03.github.io/projects/delrev.html) | 2025.04 ~ 07 · 4명 | 저장소를 만들고 운영(LFS, 브랜치·머지). 가정주택 방해자 5종을 NavMesh·상태 기계로 처음 구현, 세이브 10칸. 커밋 31개 |
+| **병원 예약 시스템**<br>제로톤 해커톤 | 2025.03 · 4명 | Flask 백엔드 일부. 회원가입·로그인 API, 예약 신청·확정 API와 테이블. 커밋 27개 중 7개 |
 
 ### 지금 하는 것
 
@@ -63,5 +64,5 @@
 |---|---|
 | 2022.03 ~ 2028.02 (예정) | 단국대학교 컴퓨터공학과, 학점 4.1 / 4.5 |
 | 2023.09 ~ 2024.12 | 학부연구생, 컴퓨터 비전 연구실 (김대원 교수). 영상처리 발표 10회 |
-| 2025 여름 (2개월) | DKU expert, 사설 클라우드 구축 |
+| 2025 여름 (2개월) | DKU SWExpert, 사설 클라우드 구축 |
 | 2025.09 ~ 2027.05 (예정) | 공군 복무 |
