@@ -30,7 +30,7 @@
 | 프로젝트 | 언제 · 누구랑 | 내가 한 것 |
 |---|---|---|
 | [**공연 날 안내서 AI**](https://github.com/egoist-dev03/concert-guide-ai)<br>KU 캠퍼스타운 AI 글로벌 해커톤<br>[자세히 →](https://egoist-dev03.github.io/projects/concert-guide.html) | 2026.11 · 2명 | 백엔드(NestJS·Prisma·PostgreSQL)와 배포. 공연 1,243개 수집, 서버 시험 86개, 첫 응답 21초 → 약 4초. 커밋 74개 중 45개 |
-| [**CFS · 개인 클라우드 드라이브**](https://github.com/hitori839/Cloud-File-Service)<br>개인 프로젝트 | 2026.09 · 1인 | Spring Boot·PostgreSQL·S3 회원별 드라이브. JWT 인증, 남의 파일은 404. Docker Compose → kind → Terraform(ECS Fargate·RDS)까지 단계별 배포. 커밋 22개 (화면과 문서는 AI와 함께) |
+| [**CFS · 개인 클라우드 드라이브**](https://github.com/egoist-dev03/Cloud-File-Service)<br>개인 프로젝트 | 2026.09 · 1인 | Spring Boot·PostgreSQL·S3 회원별 드라이브. JWT 인증, 남의 파일은 404. Docker Compose → kind → Terraform(ECS Fargate·RDS)까지 단계별 배포. 커밋 22개 (화면과 문서는 AI와 함께) |
 | [**MOVIA**](https://github.com/OutSpire-DEV/movia-server)<br>Hack the Audience 2026<br>[자세히 →](https://egoist-dev03.github.io/projects/movia.html) | 2026.11 ~ 12 · 2명 | 백엔드·영상 합성 워커(Python·OpenCV)·기획. 장면 빛 맞추기, 카메라 추적 오류 수정, 운영 서버 자동 점검(GitHub Actions) |
 | **사설 클라우드 구축**<br>단국대 DKU SWExpert<br>[자세히 →](https://egoist-dev03.github.io/projects/private-cloud.html) | 2025 여름 · 2개월 | 서버 8대에 Apache CloudStack 설치. 네트워크 브리지, NFS 저장소. VM 생성과 대시보드까지 동작 |
 | [**내 동네 눈 품질 카르테**](https://github.com/egoist-dev03/snow-trend-detective)<br>NASA Space Apps 2026 삿포로 특별상<br>[자세히 →](https://egoist-dev03.github.io/projects/snow-quality.html) | 2026.11 · 1인 | 홋카이도 눈이 무거워지는지 35년치 NASA·JAXA·기상청 데이터로 판정. 주제·기능·데이터 선정과 결과 검토, 일본어 발표. 코드 대부분은 AI(Claude) 작성 |
